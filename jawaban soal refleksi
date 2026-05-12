@@ -1,0 +1,5 @@
+Soal 1 (Precedence): Fungsi power() dipanggil di dalam term() karena dalam hirarki Recursive Descent Parser, operasi yang prioritasnya lebih tinggi harus berada lebih dekat dengan level factor() (paling bawah/awal diproses). Jika term memanggil power, maka pangkat akan diikat lebih kuat daripada perkalian.
+
+Soal 2 (Analisis Semantik): Jika z tidak ada di symbol_table, maka akan muncul ParserError dengan pesan "Semantic Error: Undefined variable 'z'". Ini karena fase analisis semantik bertugas memastikan variabel yang dipanggil sudah dideklarasikan/memiliki nilai.
+
+Soal 3 (Urutan TAC): Instruksi a ^ 2 muncul pertama karena AST membangun operasi pangkat sebagai subtree yang harus diselesaikan nilainya sebelum operasi penjumlahan (+) di level atasnya dapat dieksekusi.
